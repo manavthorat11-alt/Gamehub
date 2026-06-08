@@ -1,0 +1,14 @@
+{
+  "name": "bee-right-interior-portfolio",
+  "version": "1.0.0",
+  "description": "High-fidelity luxury interior architecture and design portfolio for Bee Right Interior",
+  "main": "index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^4.4.5"
+  }
+}
